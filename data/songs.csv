@@ -1,0 +1,101 @@
+id,title,artist,genre,language,vocals,moods,activities,description
+001,Weightless,Marconi Union,Ambient,None,instrumental,calm dreamy peaceful,sleep meditation relaxation,Slow atmospheric electronic textures and gentle drifting soundscapes
+002,An Ending (Ascent),Brian Eno,Ambient,None,instrumental,calm reflective dreamy,study focus sleep,Soft floating synthesizers with spacious sustained tones
+003,Near Light,Ólafur Arnalds,Modern Classical,None,instrumental,calm reflective hopeful,study focus rain,Delicate piano and electronic textures with a gradual rhythmic build
+004,Nuvole Bianche,Ludovico Einaudi,Modern Classical,None,instrumental,reflective sad tender,study reading rain,Expressive solo piano with a gentle repeating melody
+005,River Flows in You,Yiruma,Modern Classical,None,instrumental,romantic calm tender,study reading relaxation,Flowing solo piano with a soft lyrical melody
+006,Clair de Lune,Claude Debussy,Classical,None,instrumental,calm dreamy reflective,sleep reading relaxation,Quiet impressionist piano with a spacious night atmosphere
+007,Prelude in E Minor,Frédéric Chopin,Classical,None,instrumental,sad reflective melancholic,reading rain solitude,Slow introspective solo piano and rich harmonies
+008,So What,Miles Davis,Jazz,None,instrumental,cool calm sophisticated,work focus dinner,Modal jazz with trumpet and a relaxed swinging rhythm section
+009,Take Five,The Dave Brubeck Quartet,Jazz,None,instrumental,cool playful relaxed,work dinner focus,Jazz saxophone melody and an unusual five beat groove
+010,First Breath After Coma,Explosions in the Sky,Post Rock,None,instrumental,hopeful cinematic energetic,walk creativity travel,Layered guitars building from quiet textures to a sweeping crescendo
+011,Your Hand in Mine,Explosions in the Sky,Post Rock,None,instrumental,hopeful tender cinematic,walk travel reflection,Interlocking guitar melodies and uplifting instrumental dynamics
+012,Awake,Tycho,Electronic,None,instrumental,calm hopeful bright,work focus drive,Instrumental electronic grooves with warm synthesizers and guitars
+013,A Walk,Tycho,Electronic,None,instrumental,dreamy calm nostalgic,walk study focus,Soft electronic pulse and sunlit instrumental textures
+014,Intro,The xx,Indie,None,sung,moody cool reflective,drive focus night,Minimal guitar motif and wordless vocals over a steady electronic beat
+015,Time,Hans Zimmer,Soundtrack,None,instrumental,cinematic emotional hopeful,creativity reflection work,Gradually building orchestral music with a repeating piano motif
+016,Happy,Pharrell Williams,Pop,English,sung,happy cheerful energetic,dance party celebration,Bright pop with handclaps and an optimistic singalong groove
+017,Walking on Sunshine,Katrina and the Waves,Pop Rock,English,sung,happy bright energetic,morning dance celebration,Upbeat guitars brass and a sunny buoyant chorus
+018,Don't Stop Me Now,Queen,Rock,English,sung,happy energetic confident,exercise run party,Fast piano driven rock with an exuberant theatrical vocal
+019,Uptown Funk,Mark Ronson feat. Bruno Mars,Funk,English,sung,energetic playful confident,dance party exercise,Punchy brass and a strong danceable funk groove
+020,Levitating,Dua Lipa,Pop,English,sung,happy energetic romantic,dance party drive,Disco influenced pop with a bouncy bass line and bright vocals
+021,Blinding Lights,The Weeknd,Synthpop,English,sung,energetic nostalgic moody,drive run night,Fast synthesizer driven pop with an eighties inspired pulse
+022,Titanium,David Guetta feat. Sia,Electronic,English,sung,energetic confident empowering,exercise run motivation,Soaring vocals and a driving electronic dance beat
+023,Stronger,Kanye West,Hip Hop,English,sung,energetic confident determined,exercise run motivation,Electronic sampled hip hop with a forceful rhythmic pulse
+024,Lose Yourself,Eminem,Hip Hop,English,sung,determined intense energetic,exercise motivation run,Tense hip hop production and a focused urgent rap delivery
+025,Eye of the Tiger,Survivor,Rock,English,sung,confident determined energetic,exercise motivation run,Driving guitar riffs and a steady anthemic rock beat
+026,Someone Like You,Adele,Pop,English,sung,sad heartbreak reflective,rain solitude reflection,Emotional piano ballad with intimate expressive singing
+027,Fix You,Coldplay,Alternative,English,sung,sad hopeful emotional,reflection rain comfort,Soft organ and vocals that grow into an uplifting band crescendo
+028,The Night We Met,Lord Huron,Indie Folk,English,sung,sad heartbreak nostalgic,rain night solitude,Hushed folk textures with a wistful spacious vocal
+029,Holocene,Bon Iver,Indie Folk,English,sung,reflective calm wistful,walk rain reading,Layered acoustic guitar and delicate atmospheric singing
+030,Fast Car,Tracy Chapman,Folk,English,sung,reflective hopeful nostalgic,drive travel reflection,Acoustic storytelling with a steady gentle guitar pattern
+031,Bloom,The Paper Kites,Indie Folk,English,sung,romantic calm tender,reading relaxation morning,Soft fingerpicked acoustic guitar and intimate vocal harmonies
+032,Better Together,Jack Johnson,Acoustic,English,sung,happy romantic calm,morning dinner relaxation,Easygoing acoustic strumming with a warm intimate vocal
+033,Come Away With Me,Norah Jones,Jazz,English,sung,romantic calm tender,dinner relaxation evening,Soft jazz influenced piano and intimate unhurried singing
+034,All of Me,John Legend,Pop,English,sung,romantic emotional tender,dinner wedding reflection,Piano led love ballad with expressive vocals
+035,Get Lucky,Daft Punk feat. Pharrell Williams,Funk,English,sung,happy cool energetic,dance party drive,Smooth disco funk with rhythmic guitar and a relaxed dance groove
+036,Midnight City,M83,Synthpop,English,sung,dreamy energetic nostalgic,drive night travel,Shimmering synthesizers with a big nocturnal pop atmosphere
+037,Ilahi,Arijit Singh,Bollywood,Hindi,sung,happy adventurous hopeful,travel walk drive,Breezy Hindi film song with a lively wandering feel
+038,Kun Faya Kun,A. R. Rahman feat. Javed Ali and Mohit Chauhan,Sufi,Hindi,sung,spiritual calm reflective,meditation reflection relaxation,Expansive devotional singing and a gentle repeating rhythmic accompaniment
+039,Tum Hi Ho,Arijit Singh,Bollywood,Hindi,sung,romantic sad emotional,rain reflection solitude,Dramatic Hindi film love ballad with piano and strings
+040,Chaiyya Chaiyya,Sukhwinder Singh and Sapna Awasthi,Bollywood,Hindi,sung,energetic joyful adventurous,dance party travel,Percussive Hindi film dance song with a rolling rhythmic drive
+041,Channa Mereya,Arijit Singh,Bollywood,Hindi,sung,sad heartbreak emotional,rain reflection solitude,Expressive Hindi film song with an emotional melodic build
+042,Munbe Vaa,Shreya Ghoshal and Naresh Iyer,Film,Tamil,sung,romantic dreamy tender,dinner relaxation evening,Soft Tamil film melody with flowing vocals and lush accompaniment
+043,Vaseegara,Bombay Jayashri,Film,Tamil,sung,romantic calm dreamy,relaxation evening rain,Intimate Tamil film singing with a gentle smooth melodic flow
+044,Aaluma Doluma,Anirudh Ravichander and Badshah,Film,Tamil,sung,energetic intense confident,dance exercise party,High energy Tamil film dance track with forceful percussion
+045,Nenjukkul Peidhidum,Hariharan feat. Devan Ekambaram and V. V. Prassanna,Film,Tamil,sung,romantic hopeful tender,travel walk rain,Melodic Tamil film song with bright guitar textures and warm vocals
+046,Rowdy Baby,Dhanush and Dhee,Film,Tamil,sung,happy energetic playful,dance party exercise,Bouncy Tamil film dance song with punchy rhythmic production
+047,Butta Bomma,Armaan Malik,Film,Telugu,sung,romantic happy playful,dance travel celebration,Bright Telugu film melody with a light rhythmic groove
+048,Samajavaragamana,Sid Sriram,Film,Telugu,sung,romantic calm tender,evening relaxation dinner,Smooth Telugu film vocals over a gentle melodic accompaniment
+049,Sunset Lover,Petit Biscuit,Electronic,None,sung,dreamy calm nostalgic,study drive relaxation,Soft electronic beat with a repeating wordless processed vocal sample
+050,Experience,Ludovico Einaudi,Modern Classical,None,instrumental,cinematic emotional hopeful,creativity reflection focus,Repeating piano figures with strings and a growing rhythmic intensity
+051,Here Comes the Sun,The Beatles,Folk Rock,English,sung,happy hopeful bright,morning walk relaxation,Light acoustic guitar and warm melodic singing with a sunny optimistic feeling
+052,Let It Be,The Beatles,Rock,English,sung,hopeful reflective comforting,reflection comfort relaxation,Piano led rock ballad with reassuring vocals and a steady gentle pulse
+053,Blackbird,The Beatles,Acoustic,English,sung,calm hopeful intimate,reading relaxation evening,Fingerpicked acoustic guitar and a close unhurried solo vocal
+054,Dreams,Fleetwood Mac,Soft Rock,English,sung,dreamy reflective wistful,drive evening relaxation,Soft rock with a steady drum groove and floating melodic vocals
+055,Go Your Own Way,Fleetwood Mac,Rock,English,sung,energetic heartbreak determined,drive run motivation,Bright guitar driven rock with urgent singing and propulsive drums
+056,Vienna,Billy Joel,Pop Rock,English,sung,reflective calm comforting,reflection evening relaxation,Piano led storytelling with a measured pace and a patient reflective mood
+057,Piano Man,Billy Joel,Soft Rock,English,sung,nostalgic reflective warm,evening dinner reflection,Storytelling vocals with piano harmonica and a swaying rhythm
+058,Rocket Man,Elton John,Pop Rock,English,sung,dreamy nostalgic reflective,drive night reflection,Spacious piano based pop rock with a wistful soaring vocal
+059,Your Song,Elton John,Pop,English,sung,romantic tender warm,dinner wedding relaxation,Intimate piano ballad with gentle accompaniment and affectionate singing
+060,Tiny Dancer,Elton John,Soft Rock,English,sung,romantic nostalgic hopeful,drive travel reflection,Piano and guitar textures growing into a broad melodic chorus
+061,September,Earth Wind and Fire,Funk,English,sung,happy energetic joyful,dance party celebration,Bright brass and rhythmic guitars over a buoyant danceable funk groove
+062,Dancing Queen,ABBA,Pop,English,sung,happy energetic nostalgic,dance party celebration,Shimmering piano and layered harmonies with a sweeping dance pop chorus
+063,Gimme! Gimme! Gimme! (A Man After Midnight),ABBA,Disco,English,sung,energetic dramatic nostalgic,dance party night,A repeating synthesizer hook and a strong disco pulse
+064,Stayin' Alive,Bee Gees,Disco,English,sung,confident cool energetic,dance walk party,Falsetto harmonies and a tight rhythmic disco groove
+065,I Wanna Dance with Somebody (Who Loves Me),Whitney Houston,Pop,English,sung,happy energetic romantic,dance party celebration,Bright synthesizers and powerful singing with an exuberant pop chorus
+066,Good as Hell,Lizzo,Pop,English,sung,confident happy empowering,morning motivation dance,Upbeat pop with punchy rhythms and a spirited self affirming vocal
+067,Shake It Off,Taylor Swift,Pop,English,sung,happy playful energetic,dance party motivation,Bouncy pop percussion and a playful rhythmic singalong hook
+068,Cruel Summer,Taylor Swift,Synthpop,English,sung,energetic romantic intense,drive summer party,Bright synthesizer textures and urgent melodic pop vocals
+069,cardigan,Taylor Swift,Indie Folk,English,sung,reflective sad nostalgic,rain evening reflection,Soft piano and understated percussion with intimate wistful singing
+070,ocean eyes,Billie Eilish,Dream Pop,English,sung,dreamy calm tender,night relaxation rain,Airy layered vocals over soft spacious electronic textures
+071,everything i wanted,Billie Eilish,Alternative,English,sung,reflective moody calm,night reflection solitude,Hushed singing with a restrained electronic pulse and atmospheric production
+072,lovely,Billie Eilish and Khalid,Pop,English,sung,sad reflective emotional,rain solitude reflection,Two intimate voices with delicate piano and swelling string textures
+073,Someone You Loved,Lewis Capaldi,Pop,English,sung,sad heartbreak emotional,rain reflection solitude,An expressive piano ballad with a gradually intensifying vocal
+074,Let Her Go,Passenger,Indie Folk,English,sung,sad heartbreak reflective,evening rain reflection,Acoustic guitar and gentle percussion supporting a wistful storytelling vocal
+075,Say You Won't Let Go,James Arthur,Pop,English,sung,romantic tender hopeful,dinner wedding reflection,Soft acoustic pop accompaniment with warm close singing
+076,Perfect,Ed Sheeran,Pop,English,sung,romantic tender warm,wedding dinner relaxation,A gently swaying love ballad with acoustic guitar and orchestral textures
+077,Photograph,Ed Sheeran,Acoustic,English,sung,romantic nostalgic tender,reflection rain relaxation,Acoustic guitar and piano growing into a warm melodic pop arrangement
+078,Thinking Out Loud,Ed Sheeran,Soul,English,sung,romantic warm calm,dinner wedding relaxation,Soft soul influenced guitar and a slow rhythmic groove
+079,Yellow,Coldplay,Alternative,English,sung,romantic hopeful emotional,drive evening reflection,Ringing guitar chords and expressive singing with a steady band pulse
+080,Paradise,Coldplay,Alternative,English,sung,hopeful dreamy cinematic,travel drive motivation,Orchestral textures and electronic rhythms building toward a wide melodic chorus
+081,Viva La Vida,Coldplay,Alternative,English,sung,energetic cinematic reflective,travel walk creativity,Rhythmic strings and percussion with expansive layered singing
+082,A Sky Full of Stars,Coldplay,Electronic,English,sung,hopeful energetic joyful,dance run celebration,Piano and soaring vocals building into bright electronic dance production
+083,Radioactive,Imagine Dragons,Alternative,English,sung,intense energetic determined,exercise motivation run,Heavy electronic percussion and dramatic rock influenced vocals
+084,Believer,Imagine Dragons,Rock,English,sung,intense confident energetic,exercise motivation run,Forceful percussion and rhythmic singing with a powerful repeated chorus
+085,Thunder,Imagine Dragons,Pop Rock,English,sung,confident playful energetic,exercise walk motivation,Minimal electronic rhythms and a repeating processed vocal hook
+086,Counting Stars,OneRepublic,Pop Rock,English,sung,energetic hopeful adventurous,travel drive run,Rhythmic acoustic guitar with a lively beat and a broad melodic chorus
+087,Dog Days Are Over,Florence and the Machine,Indie Rock,English,sung,joyful energetic hopeful,run dance celebration,Harp and percussion growing into an exuberant expansive vocal performance
+088,Riptide,Vance Joy,Indie Folk,English,sung,playful happy adventurous,travel walk summer,Light strummed ukulele and bright acoustic folk singing
+089,Ho Hey,The Lumineers,Indie Folk,English,sung,warm hopeful romantic,travel walk celebration,Acoustic strumming stomping percussion and communal melodic vocals
+090,Home,Edward Sharpe and the Magnetic Zeros,Indie Folk,English,sung,happy romantic warm,travel celebration walk,Conversational duet singing with whistling and a lively acoustic ensemble
+091,Banana Pancakes,Jack Johnson,Acoustic,English,sung,calm warm playful,morning relaxation rain,Easygoing acoustic guitar and relaxed close singing
+092,Sunrise,Norah Jones,Jazz,English,sung,calm warm hopeful,morning dinner relaxation,Unhurried piano and gentle vocals with a soft rhythmic sway
+093,Don't Know Why,Norah Jones,Jazz,English,sung,reflective calm wistful,dinner evening relaxation,Soft piano and jazz influenced singing over a restrained rhythm section
+094,Put Your Records On,Corinne Bailey Rae,Soul,English,sung,happy warm calm,morning relaxation walk,Light guitar and warm soul vocals with an easygoing groove
+095,Lovely Day,Bill Withers,Soul,English,sung,happy hopeful warm,morning walk relaxation,A steady bass groove and warm vocals with an uplifting sustained refrain
+096,Ain't No Sunshine,Bill Withers,Soul,English,sung,sad heartbreak reflective,rain evening solitude,Spare soulful singing with restrained guitar and strings
+097,Three Little Birds,Bob Marley and the Wailers,Reggae,English,sung,calm happy comforting,morning relaxation comfort,A relaxed reggae rhythm and warm reassuring melodic singing
+098,Is This Love,Bob Marley and the Wailers,Reggae,English,sung,romantic happy calm,dinner relaxation summer,Light offbeat guitar and a warm flowing reggae groove
+099,Better Days,OneRepublic,Pop,English,sung,hopeful comforting reflective,morning motivation comfort,Piano led pop with warm vocals and a hopeful gradual build
+100,Good Life,OneRepublic,Pop Rock,English,sung,happy hopeful adventurous,travel drive celebration,Bright rhythmic pop rock with whistling and an expansive melodic chorus

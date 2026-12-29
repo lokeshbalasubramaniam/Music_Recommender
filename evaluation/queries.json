@@ -1,0 +1,25 @@
+{
+  "provenance": "Author-created pilot relevance labels for demonstrating evaluation. These prompts were written during development, are not a held-out benchmark, and are not an independent user study. Labels are subjective and may be incomplete.",
+  "queries": [
+    {"id":"focus","query":"calm instrumental music for study and concentration","relevant":["001","002","003","004","005","006","008","009","012","013","049"]},
+    {"id":"sleep","query":"something quiet and floating to help me wind down before bed","relevant":["001","002","004","005","006","007","013","070"]},
+    {"id":"gym","query":"energetic intense songs for a tough workout","relevant":["018","019","022","023","024","025","044","046","083","084","085"]},
+    {"id":"morning","query":"happy hopeful songs to start a fresh morning","relevant":["016","017","032","051","061","062","066","067","092","094","095","097","099"]},
+    {"id":"heartbreak","query":"sad songs about heartbreak for a rainy evening","relevant":["026","027","028","039","041","069","071","072","073","074","096"]},
+    {"id":"romance","query":"warm romantic music for a quiet dinner","relevant":["005","031","032","033","034","042","043","048","059","075","076","078","098"]},
+    {"id":"night-drive","query":"dreamy synthesizer music for driving at night","relevant":["012","014","021","036","049","054","058","068","070","080"]},
+    {"id":"travel","query":"happy adventurous songs for a road trip","relevant":["030","037","040","045","047","051","086","088","089","090","100"]},
+    {"id":"party","query":"joyful dance music for a celebration with friends","relevant":["016","017","019","020","035","040","046","061","062","063","064","065","067","082","087"]},
+    {"id":"jazz","query":"calm jazz for dinner","relevant":["008","009","033","092","093"]},
+    {"id":"piano","query":"gentle expressive piano for reading on a rainy day","relevant":["003","004","005","006","007","026","033","056","059","092","093"]},
+    {"id":"cinematic","query":"hopeful cinematic instrumental music that builds gradually","relevant":["003","010","011","015","050"]},
+    {"id":"tamil-love","query":"romantic Tamil songs for a relaxed evening","relevant":["042","043","045"]},
+    {"id":"tamil-dance","query":"energetic Tamil music for dancing and exercise","relevant":["044","046"]},
+    {"id":"hindi-travel","query":"happy Hindi songs for travelling","relevant":["037","040"]},
+    {"id":"hindi-heartbreak","query":"sad emotional Hindi songs for heartbreak","relevant":["039","041"]},
+    {"id":"acoustic","query":"warm acoustic guitar music for a lazy morning","relevant":["029","030","031","032","051","053","074","077","088","089","091"]},
+    {"id":"confidence","query":"confident empowering songs to motivate myself","relevant":["018","019","022","023","024","025","044","066","083","084","085"]},
+    {"id":"meditation","query":"peaceful reflective music for meditation","relevant":["001","002","003","005","006","038"]},
+    {"id":"comfort","query":"comforting hopeful music after a difficult day","relevant":["027","031","032","052","056","095","097","099"]}
+  ]
+}
